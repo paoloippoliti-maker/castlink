@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Castello — Immagine cliccabile</title>
+<style>
+  body {
+    margin: 0;
+    background: #0f1220;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 24px;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;
+  }
+  .frame {
+    width: min(1000px, 96vw);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 24px 64px rgba(0,0,0,0.45);
+    background: #111;
+    text-align: center;
+  }
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+    cursor: pointer;
+  }
+  .caption {
+    color: #e9ecf1;
+    opacity: .85;
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+</style>
+</head>
+<body>
+  <div class="frame">
+    <!-- Clic sull'immagine apre il Genially in una nuova scheda -->
+    <a href="https://view.genially.com/6905f0203fd7e2c42084c907" target="_blank" rel="noopener">
+      <img src="castello.png" alt="Clicca sul castello per aprire l'attività">
+    </a>
+    <div class="caption">Clicca sul castello per aprire l'attività Genially.</div>
+  </div>
+</body>
+</html>
